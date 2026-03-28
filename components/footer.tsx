@@ -45,7 +45,7 @@ const Footer: React.FC = () => {
         {/* Social Icons */}
         <div className="flex gap-4 text-blue-800">
           <a
-            href="https://www.facebook.com/muaz.almuttaki"
+            href="https://www.facebook.com/share/1CjKA7YGvK/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-blue-500 transition"
