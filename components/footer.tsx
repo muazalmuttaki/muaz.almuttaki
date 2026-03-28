@@ -63,7 +63,7 @@ const Footer: React.FC = () => {
           </a>
 
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/muaz-al-muttaki-48a64129b/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bf%2Ffx%2F%2FWVTVupY%2FGX%2BUly%2BA%3D%3D"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-blue-500 transition"
