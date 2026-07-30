@@ -25,19 +25,20 @@ function Projects() {
       codeLink: "https://github.com/muazalmuttaki/dijital.tasbih",
     },
     {
+      title: "Library",
+      description: "Another modern web application using React and Tailwind CSS.",
+      image: "/project1.jpg",
+      tech: ["React", "Tailwind CSS"],
+      projectLink: "https://onlinelibreri.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/online.libreri",
+    },
+
+    {
       title: "E-commerce",
       description: "Full-stack e-commerce project with Firebase authentication and TypeScript.",
       image: "/project3.jpg",
       tech: ["TypeScript", "Firebase"],
       projectLink: "/projects/ecommerce",
-      codeLink: "https://github.com/muazalmuttaki?tab=repositories",
-    },
-    {
-      title: "Library",
-      description: "Another modern web application using React and Tailwind CSS.",
-      image: "/project1.jpg",
-      tech: ["React", "Tailwind CSS"],
-      projectLink: "/projects/project4",
       codeLink: "https://github.com/muazalmuttaki?tab=repositories",
     },
     {

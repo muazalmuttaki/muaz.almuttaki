@@ -14,7 +14,6 @@ interface ProjectCardProps {
   projectLink: string; // Project page URL
   codeLink: string;    // Github or Code URL
 }
-
 const ProjectCard: React.FC<ProjectCardProps> = ({
   title,
   description,
@@ -82,3 +81,6 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
 };
 
 export default ProjectCard;
+
+
+
