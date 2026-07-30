@@ -8,9 +8,26 @@ import Link from "next/link";
 
 function Projects() {
   const projectList = [
+
+    {
+      title: "News Portal",
+      description: "NewsPortal is a modern news platform delivering the latest, accurate, and reliable news from around the world.",
+      image: "/newsportal.png",
+      tech: ["react", "TypeScript"],
+      projectLink: "https://newsportal-henna.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/newsportal",
+    },
+    {
+      title: "Library",
+      description: "Digital Library is a modern online library that provides easy access to books, resources, and knowledge anytime, anywhere.",
+      image: "/project1.jpg",
+      tech: ["React", "Tailwind CSS"],
+      projectLink: "https://onlinelibreri.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/online.libreri",
+    },
     {
       title: "Rojnamcha",
-      description: "Located at Justice Shahabuddin Park, this is a women-owned store known for its large collection.",
+      description: "Blog is a platform for sharing ideas, insights, and stories through engaging and informative articles on a variety of topics.",
       image: "/Image.png",
       tech: ["React", "Tailwind CSS"],
       projectLink: "https://rojnamcha.vercel.app/",
@@ -25,15 +42,6 @@ function Projects() {
       codeLink: "https://github.com/muazalmuttaki/dijital.tasbih",
     },
     {
-      title: "Library",
-      description: "Another modern web application using React and Tailwind CSS.",
-      image: "/project1.jpg",
-      tech: ["React", "Tailwind CSS"],
-      projectLink: "https://onlinelibreri.vercel.app/",
-      codeLink: "https://github.com/muazalmuttaki/online.libreri",
-    },
-
-    {
       title: "E-commerce",
       description: "Full-stack e-commerce project with Firebase authentication and TypeScript.",
       image: "/project3.jpg",
@@ -42,17 +50,9 @@ function Projects() {
       codeLink: "https://github.com/muazalmuttaki?tab=repositories",
     },
     {
-      title: "Project 5",
-      description: "Next.js + TypeScript project showcasing reusable components.",
-      image: "/project2.jpg",
-      tech: ["Next.js", "TypeScript"],
-      projectLink: "/projects/project5",
-      codeLink: "https://github.com/muazalmuttaki?tab=repositories",
-    },
-    {
       title: "Project 6",
       description: "A web app with advanced TypeScript and Firebase integration.",
-      image: "/project3.jpg",
+      image: "/project2.jpg",
       tech: ["TypeScript", "Firebase"],
       projectLink: "/projects/project6",
       codeLink: "https://github.com/muazalmuttaki?tab=repositories",
