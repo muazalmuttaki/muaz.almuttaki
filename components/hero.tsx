@@ -108,29 +108,18 @@ export default function Hero() {
         </div>
 
         {/* -------- Image Section -------- */}
-        <motion.div
-          className="lg:w-1/2 flex justify-center lg:justify-end mt-6 lg:mt-0"
-          initial={{ opacity: 0, scale: 0.85 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-        >
-          <motion.div
-            className="relative"
-            animate={{ rotate: [0, 1.5, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <div className="absolute inset-0 bg-[#a2bbe4] opacity-20 blur-3xl rounded-full animate-pulse" />
+      
+            <div className="absolute inset-0 bg-[#a2bbe4] opacity-20 blur-3xl rounded-full " />
             <div className="relative w-40 h-40 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-[400px] lg:h-[400px] rounded-full overflow-hidden border-4 border-white shadow-xl">
               <Image
-                src="/muaz.png"
+                src="/AM.png"
                 alt="Muaz Al Muttaki"
                 fill
                 className="object-cover object-top"
                 priority
               />
             </div>
-          </motion.div>
-        </motion.div>
+         
 
       </div>
     </section>
