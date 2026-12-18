@@ -10,6 +10,15 @@ function Projects() {
   const projectList = [
 
     {
+      title: "Expense Tracker",
+      description: "A web app with advanced TypeScript and Firebase integration.",
+      image: "/project1.jpeg",
+      tech: ["TypeScript", "Firebase"],
+      projectLink: "https://expense-trackermoaz.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/expense-tracker.moaz",
+    },
+
+    {
       title: "News Portal",
       description: "NewsPortal is a modern news platform delivering the latest, accurate, and reliable news from around the world.",
       image: "/newsportal.png",
@@ -47,14 +56,6 @@ function Projects() {
       image: "/project3.jpg",
       tech: ["TypeScript", "Firebase"],
       projectLink: "/projects/ecommerce",
-      codeLink: "https://github.com/muazalmuttaki?tab=repositories",
-    },
-    {
-      title: "Project 6",
-      description: "A web app with advanced TypeScript and Firebase integration.",
-      image: "/project2.jpg",
-      tech: ["TypeScript", "Firebase"],
-      projectLink: "/projects/project6",
       codeLink: "https://github.com/muazalmuttaki?tab=repositories",
     },
   ];
