@@ -20,9 +20,9 @@ function Projects() {
 
     {
       title: "News Portal",
-      description: "NewsPortal is a modern news platform delivering the latest, accurate, and reliable news from around the world.",
+      description: "A modern online news platform delivering the latest, accurate, and objective news, field reports, and photo stories from home and abroad.",
       image: "/newsportal.png",
-      tech: ["react", "TypeScript"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Sanity CMS"],
       projectLink: "https://protibedon24.vercel.app/",
       codeLink: "https://github.com/muazalmuttaki/protibedon24",
     },
