@@ -23,8 +23,8 @@ function Projects() {
       description: "NewsPortal is a modern news platform delivering the latest, accurate, and reliable news from around the world.",
       image: "/newsportal.png",
       tech: ["react", "TypeScript"],
-      projectLink: "https://newsportal-henna.vercel.app/",
-      codeLink: "https://github.com/muazalmuttaki/newsportal",
+      projectLink: "https://protibedon24.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/protibedon24",
     },
     {
       title: "Library",
