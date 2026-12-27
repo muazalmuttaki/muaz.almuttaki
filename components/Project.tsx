@@ -11,9 +11,9 @@ function Projects() {
 
     {
       title: "Expense Tracker",
-      description: "A web app with advanced TypeScript and Firebase integration.",
+      description: "A bilingual personal finance web app with multi-wallet tracking, budgets, analytics, and PDF reports.",
       image: "/project1.jpeg",
-      tech: ["TypeScript", "Firebase"],
+     tech: ["HTML5", "Tailwind CSS", "JavaScript", "Chart.js"],
       projectLink: "https://expense-trackermoaz.vercel.app/",
       codeLink: "https://github.com/muazalmuttaki/expense-tracker.moaz",
     },
@@ -22,7 +22,7 @@ function Projects() {
       title: "News Portal",
       description: "A modern online news platform delivering the latest, accurate, and objective news, field reports, and photo stories from home and abroad.",
       image: "/newsportal.png",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Sanity CMS"],
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Sanity CMS"],
       projectLink: "https://protibedon24.vercel.app/",
       codeLink: "https://github.com/muazalmuttaki/protibedon24",
     },
@@ -31,8 +31,8 @@ function Projects() {
       description: "Digital Library is a modern online library that provides easy access to books, resources, and knowledge anytime, anywhere.",
       image: "/project1.jpg",
       tech: ["React", "Tailwind CSS"],
-      projectLink: "https://onlinelibreri.vercel.app/",
-      codeLink: "https://github.com/muazalmuttaki/online.libreri",
+      projectLink: "https://onlinelibrary-skm.vercel.app/",
+      codeLink: "https://github.com/muazalmuttaki/online-library",
     },
     {
       title: "Rojnamcha",
