@@ -13,7 +13,7 @@ const salsa = Salsa({
 export const metadata: Metadata = {
   metadataBase: new URL("https://muazalmuttaki.vercel.app"),
   title: {
-    default: "Muaz Al Muttaki | Frontend Web Developer",
+    default: "Muaz Al Muttaki",
     template: "%s | Muaz Al Muttaki",
   },
   description:
