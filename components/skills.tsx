@@ -1,9 +1,6 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
-import viteIcon from "@/public/logo.svg";
-
 import { motion, type Variants } from "framer-motion";
 import {
   FaHtml5,
@@ -11,7 +8,8 @@ import {
   FaJs,
   FaReact,
   FaNodeJs,
-  FaWordpress,
+  FaGitAlt,
+  FaGithub,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
@@ -41,17 +39,12 @@ const skills: Skill[] = [
   { name: "JavaScript", level: "Advanced", percent: 85, icon: <FaJs className="text-yellow-400" /> },
   { name: "TypeScript", level: "Intermediate", percent: 65, icon: <SiTypescript className="text-blue-600" /> },
   { name: "React", level: "Advanced", percent: 85, icon: <FaReact className="text-cyan-400" /> },
-  {
-    name: "Vite",
-    level: "Advanced",
-    percent: 85,
-    icon: <Image src={viteIcon} alt="Vite" width={48} height={48} />,
-  },
   { name: "Next.js", level: "Intermediate", percent: 65, icon: <SiNextdotjs className="text-black" /> },
   { name: "Node.js", level: "Intermediate", percent: 65, icon: <FaNodeJs className="text-green-500" /> },
   { name: "Express.js", level: "Intermediate", percent: 65, icon: <SiExpress className="text-gray-700" /> },
   { name: "MongoDB", level: "Intermediate", percent: 65, icon: <SiMongodb className="text-green-600" /> },
-  { name: "WordPress", level: "Advanced", percent: 80, icon: <FaWordpress className="text-blue-500" /> },
+  { name: "Git", level: "Intermediate", percent: 70, icon: <FaGitAlt className="text-orange-600" /> },
+  { name: "GitHub", level: "Advanced", percent: 80, icon: <FaGithub className="text-gray-900" /> },
 ];
 
 /* ---------------- Animations ---------------- */

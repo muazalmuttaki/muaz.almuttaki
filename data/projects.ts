@@ -12,7 +12,7 @@ export const featuredProjects: Project[] = [
   {
     title: "Expense Tracker",
     description:
-      "A bilingual personal finance web app with multi-wallet tracking, budgets, analytics, and PDF reports.",
+      "A bilingual (Bengali & English) personal finance web app featuring multi-wallet tracking, monthly budgets, savings goals, debt management, interactive analytics, and PDF reports.",
     image: "/project1.jpeg",
     tech: ["HTML5", "Tailwind CSS", "JavaScript", "Chart.js"],
     projectLink: "https://expense-trackermoaz.vercel.app/",
@@ -30,16 +30,16 @@ export const featuredProjects: Project[] = [
   {
     title: "Library",
     description:
-      "Digital Library is a modern online library that provides easy access to books, resources, and knowledge anytime, anywhere.",
+      "PATHAGAR is a modern online library with category filtering, search, and a built-in PDF viewer for easy access to books anytime, anywhere.",
     image: "/project1.jpg",
-    tech: ["React", "Tailwind CSS"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Sanity CMS"],
     projectLink: "https://onlinelibrary-skm.vercel.app/",
     codeLink: "https://github.com/muazalmuttaki/online-library",
   },
   {
     title: "Rojnamcha",
     description:
-      "Blog is a platform for sharing ideas, insights, and stories through engaging and informative articles on a variety of topics.",
+      "Rojnamcha is a blog platform for sharing ideas, insights, and stories through engaging and informative articles on a variety of topics.",
     image: "/Image.png",
     tech: ["React", "Tailwind CSS"],
     projectLink: "https://rojnamcha.vercel.app/",

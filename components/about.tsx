@@ -57,10 +57,11 @@ export default function AboutMe() {
               <span className="font-semibold text-gray-900">
                 Muaz Al Muttaki
               </span>
-              , a passionate Frontend Developer dedicated to crafting clean,
+              , a passionate Frontend Web Developer dedicated to crafting clean,
               fast, and user-friendly web experiences. I enjoy building reusable
-              UI components, solving complex challenges, and optimizing
-              performance with modern tools like React and Shadcn UI.
+              UI components, solving practical challenges, and optimizing
+              performance with modern tools like React, Next.js, and Tailwind
+              CSS.
             </p>
 
             {/* Features */}
@@ -84,8 +85,8 @@ export default function AboutMe() {
             {/* Button */}
             <div className="flex justify-center lg:justify-start">
               <Link
-                href="/#project"
-                className="bg-[#0148b9] text-white font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-white hover:text-[#0148b9] transition-all duration-300 text-center"
+                href="/about"
+                className="bg-[#0148b9] text-white font-semibold px-8 py-3 rounded-lg shadow-lg border border-[#0148b9] hover:bg-white hover:text-[#0148b9] transition-all duration-300 text-center"
               >
                 See details
               </Link>
