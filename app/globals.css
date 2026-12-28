@@ -1,13 +1,8 @@
-
-@import url("https://fonts.googleapis.com/css2?family=Salsa&display=swap") ;
-
-
 @import "tailwindcss";
 @import "tw-animate-css";
 
-
 .root {
-   font-family: 'Salsa', cursive;
+  font-family: var(--font-salsa), "Salsa", cursive;
 }
 
 @custom-variant dark (&:is(.dark *));
@@ -48,7 +43,7 @@
   --color-card: var(--card);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
+  --radius-lg: calc(var(--radius));
   --radius-xl: calc(var(--radius) + 4px);
   --radius-2xl: calc(var(--radius) + 8px);
   --radius-3xl: calc(var(--radius) + 12px);
@@ -125,6 +120,10 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+  }
   * {
     @apply border-border outline-ring/50;
   }

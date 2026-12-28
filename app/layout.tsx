@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
-import "./globals.css"; 
-
+import { Salsa } from "next/font/google";
+import "./globals.css";
 
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
+
+const salsa = Salsa({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-salsa",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -28,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={salsa.variable}>
       <body suppressHydrationWarning>
         <Navbar />
         {children}

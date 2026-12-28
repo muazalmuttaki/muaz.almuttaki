@@ -8,10 +8,11 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative bg-white text-gray-900 min-h-screen flex items-center py-14 lg:py-8 overflow-hidden"
+      className="relative bg-white text-gray-900 min-h-screen flex items-center pt-24 pb-14 lg:py-8 overflow-hidden"
     >
       {/* ---------------- SVG Background ---------------- */}
       <svg
+        aria-hidden="true"
         className="absolute inset-0 w-full h-full pointer-events-none"
         viewBox="0 0 800 600"
         fill="none"
@@ -47,7 +48,6 @@ export default function Hero() {
 
       {/* ---------------- Hero Content ---------------- */}
       <div className="relative z-10 w-full max-w-[1200px] mx-auto px-6 lg:px-8 flex flex-col-reverse lg:flex-row items-center justify-between gap-10">
-        
         {/* -------- Text Section -------- */}
         <div className="lg:w-1/2 flex flex-col items-center lg:items-start text-center lg:text-left">
           <motion.h1
@@ -78,22 +78,21 @@ export default function Hero() {
             Frontend Web Developer
           </motion.span>
 
-          <p
-            className="mt-4 text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-[500px]"
-          >
+          <p className="mt-4 text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-[500px]">
             I craft fast, responsive, and user-friendly web experiences, designing clean and interactive interfaces while leveraging modern tools like React, Next.js, and Tailwind CSS.
- 
           </p>
 
           {/* Buttons */}
           <div className="mt-8 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link
-                href="#Resume"
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block bg-[#0148b9] text-white font-semibold px-8 py-3 rounded-md shadow-lg hover:bg-[#01358a] transition-all duration-300 text-center text-sm sm:text-base"
               >
                 View Resume
-              </Link>
+              </a>
             </motion.div>
 
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -108,19 +107,19 @@ export default function Hero() {
         </div>
 
         {/* -------- Image Section -------- */}
-      
-            <div className="absolute inset-0 bg-[#a2bbe4] opacity-20 blur-3xl rounded-full " />
-            <div className="relative w-40 h-40 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-[400px] lg:h-[400px] rounded-full overflow-hidden border-4 border-white shadow-xl">
-              <Image
-                src="/AM.png"
-                alt="Muaz Al Muttaki"
-                fill
-                className="object-cover object-top"
-                priority
-              />
-            </div>
-         
-
+        <div className="relative shrink-0">
+          <div className="absolute inset-0 bg-[#a2bbe4] opacity-20 blur-3xl rounded-full pointer-events-none" />
+          <div className="relative w-40 h-40 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-[400px] lg:h-[400px] rounded-full overflow-hidden border-4 border-white shadow-xl">
+            <Image
+              src="/AM.png"
+              alt="Muaz Al Muttaki"
+              fill
+              sizes="(max-width: 640px) 160px, (max-width: 768px) 256px, (max-width: 1024px) 320px, 400px"
+              className="object-cover object-top"
+              priority
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

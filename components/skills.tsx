@@ -1,9 +1,8 @@
 "use client";
 
-// File: components/Skills.tsx
 import React from "react";
 import Image from "next/image";
-import logo from "@/public/logo.svg";
+import viteIcon from "@/public/logo.svg";
 
 import { motion, type Variants } from "framer-motion";
 import {
@@ -12,13 +11,12 @@ import {
   FaJs,
   FaReact,
   FaNodeJs,
-  FaWordpress 
+  FaWordpress,
 } from "react-icons/fa";
 import {
   SiNextdotjs,
   SiTypescript,
   SiTailwindcss,
-  
   SiMongodb,
   SiExpress,
 } from "react-icons/si";
@@ -43,7 +41,12 @@ const skills: Skill[] = [
   { name: "JavaScript", level: "Advanced", percent: 85, icon: <FaJs className="text-yellow-400" /> },
   { name: "TypeScript", level: "Intermediate", percent: 65, icon: <SiTypescript className="text-blue-600" /> },
   { name: "React", level: "Advanced", percent: 85, icon: <FaReact className="text-cyan-400" /> },
-  { name: "Vite",level: "Advanced",percent: 85, icon:(<Image src={logo} alt="Vite" width={48} height={48} />),},
+  {
+    name: "Vite",
+    level: "Advanced",
+    percent: 85,
+    icon: <Image src={viteIcon} alt="Vite" width={48} height={48} />,
+  },
   { name: "Next.js", level: "Intermediate", percent: 65, icon: <SiNextdotjs className="text-black" /> },
   { name: "Node.js", level: "Intermediate", percent: 65, icon: <FaNodeJs className="text-green-500" /> },
   { name: "Express.js", level: "Intermediate", percent: 65, icon: <SiExpress className="text-gray-700" /> },
@@ -74,63 +77,69 @@ const itemVariants: Variants = {
 
 const Skills: React.FC = () => {
   return (
-
     <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.6 }}
-        id="skills"
-        className="bg-white text-gray-800"
-      > 
+      initial={{ opacity: 0, scale: 0.9 }}
+      whileInView={{ opacity: 1, scale: 1 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6 }}
+      id="skills"
+      className="bg-white text-gray-800"
+    >
+      <section className="py-16 bg-white text-gray-800">
+        <div className="max-w-[1200px] mx-auto px-6">
+          <motion.h2
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-3xl sm:text-4xl font-bold mb-8 text-[#0148b9] text-center root"
+          >
+            My Skills
+          </motion.h2>
 
-    <section className="py-16 bg-white text-gray-800">
-      <div className="max-w-[1200px] mx-auto px-6">
-        <motion.h3
-          initial={{ opacity: 0, y: -20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-3xl sm:text-4xl font-bold mb-8 text-[#0148b9] text-center root"
-        >
-          My Skills
-        </motion.h3>
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"
+          >
+            {skills.map((skill) => (
+              <motion.div
+                key={skill.name}
+                variants={itemVariants}
+                className="bg-blue-200/50 p-4 rounded-md shadow-md border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col items-center"
+              >
+                <div className="text-5xl mb-4 transition-transform duration-300 hover:scale-110">
+                  {skill.icon}
+                </div>
 
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"
-        >
-          {skills.map((skill, index) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              className="bg-blue-200/50 p-4 rounded-md shadow-md border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col items-center"
-            >
-              <div className="text-5xl mb-4 transition-transform duration-300 hover:scale-110">
-                {skill.icon}
-              </div>
+                <h3 className="text-xl font-heading font-bold mb-1 text-gray-900 root">
+                  {skill.name}
+                </h3>
+                <p className="text-sm text-gray-500 mb-4">{skill.level}</p>
 
-              <h3 className="text-xl font-heading font-bold mb-1 text-gray-900 root">
-                {skill.name}
-              </h3>
-              <p className="text-sm text-gray-500 mb-4">{skill.level}</p>
-
-              <div className="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
-                <motion.div
-                  initial={{ width: 0 }}
-                  whileInView={{ width: `${skill.percent}%` }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1 }}
-                  className="h-full rounded-full bg-[#0148b9]"
-                />
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
-      </div>
-    </section>
+                <div
+                  className="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden"
+                  role="progressbar"
+                  aria-valuenow={skill.percent}
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-label={`${skill.name} skill level`}
+                >
+                  <motion.div
+                    initial={{ width: 0 }}
+                    whileInView={{ width: `${skill.percent}%` }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1 }}
+                    className="h-full rounded-full bg-[#0148b9]"
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
     </motion.div>
   );
 };

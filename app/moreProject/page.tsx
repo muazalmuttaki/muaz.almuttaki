@@ -1,139 +1,63 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import ProjectCard from "@/components/projectCard";
+import { moreProjects } from "@/data/projects";
 
-
-"use client";
-
-// File: components/Skills.tsx
-import React from "react";
-
-
-import { motion, type Variants } from "framer-motion";
-import {
-  FaHtml5,
-  FaCss3Alt,
-  FaJs,
-  FaReact,
-  FaNodeJs,
-  FaWordpress 
-} from "react-icons/fa";
-import {
-  SiNextdotjs,
-  SiTypescript,
-  SiTailwindcss,
-  SiVite,
-  SiMongodb,
-  SiExpress,
-} from "react-icons/si";
-
-/* ---------------- Types ---------------- */
-
-type SkillLevel = "Expert" | "Advanced" | "Intermediate";
-
-interface Skill {
-  name: string;
-  level: SkillLevel;
-  percent: number;
-  icon: React.ReactNode;
-}
-
-/* ---------------- Data ---------------- */
-
-const skills: Skill[] = [
-  { name: "HTML", level: "Expert", percent: 100, icon: <FaHtml5 className="text-orange-500" /> },
-  { name: "CSS", level: "Expert", percent: 100, icon: <FaCss3Alt className="text-blue-500" /> },
-  { name: "TailwindCSS", level: "Advanced", percent: 85, icon: <SiTailwindcss className="text-blue-500" /> },
-  { name: "JavaScript", level: "Advanced", percent: 85, icon: <FaJs className="text-yellow-400" /> },
-  { name: "TypeScript", level: "Intermediate", percent: 65, icon: <SiTypescript className="text-blue-600" /> },
-  { name: "React", level: "Advanced", percent: 85, icon: <FaReact className="text-cyan-400" /> },
-  { name: "Vite", level: "Intermediate", percent: 65, icon: <SiVite className="text-purple-500" /> },
-  { name: "Next.js", level: "Intermediate", percent: 65, icon: <SiNextdotjs className="text-black" /> },
-  { name: "Node.js", level: "Intermediate", percent: 65, icon: <FaNodeJs className="text-green-500" /> },
-  { name: "Express.js", level: "Intermediate", percent: 65, icon: <SiExpress className="text-gray-700" /> },
-  { name: "MongoDB", level: "Intermediate", percent: 65, icon: <SiMongodb className="text-green-600" /> },
-  { name: "WordPress", level: "Advanced", percent: 80, icon: <FaWordpress className="text-blue-500" /> },
-];
-
-/* ---------------- Animations ---------------- */
-
-const containerVariants: Variants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.12 },
-  },
+export const metadata: Metadata = {
+  title: "More Projects",
 };
 
-const itemVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.5 },
-  },
-};
-
-/* ---------------- Component ---------------- */
-
-const Skills: React.FC = () => {
+export default function MoreProjectsPage() {
   return (
-
-    <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.6 }}
-        id="skills"
-        className="bg-white text-gray-800"
-      > 
-
-    <section className="py-16 bg-white text-gray-800">
+    <main className="pt-28 pb-16 bg-white text-gray-800 min-h-[calc(100vh-200px)]">
       <div className="max-w-[1200px] mx-auto px-6">
-        <motion.h3
-          initial={{ opacity: 0, y: -20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-3xl sm:text-4xl font-bold mb-8 text-[#0148b9] text-center root"
-        >
-          My Skills
-        </motion.h3>
+        <h1 className="text-3xl sm:text-4xl font-bold mb-12 text-[#0148b9] text-center root">
+          More Projects
+        </h1>
 
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"
-        >
-          {skills.map((skill, index) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              className="bg-blue-200/50 p-4 rounded-md shadow-md border border-gray-100 hover:shadow-xl hover:-translate-y-2 transition-all duration-300 flex flex-col items-center"
+        {moreProjects.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {moreProjects.map((proj) => (
+              <ProjectCard
+                key={proj.title}
+                title={proj.title}
+                description={proj.description}
+                image={proj.image}
+                tech={proj.tech}
+                projectLink={proj.projectLink}
+                codeLink={proj.codeLink}
+              />
+            ))}
+          </div>
+        ) : (
+          <div className="max-w-lg mx-auto bg-white border border-gray-200 rounded-lg shadow-md p-8 text-center">
+            <h2 className="text-xl font-semibold text-gray-900 mb-2 root">
+              Coming Soon
+            </h2>
+            <p className="text-gray-600 text-sm mb-6">
+              More projects will be added here soon. In the meantime, feel free
+              to explore my featured work on the home page.
+            </p>
+            <Link
+              href="/#project"
+              className="inline-block bg-[#0148b9] text-white font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-white hover:text-[#0148b9] transition-all duration-300 text-center"
             >
-              <div className="text-5xl mb-4 transition-transform duration-300 hover:scale-110">
-                {skill.icon}
-              </div>
+              Back to Home
+            </Link>
+          </div>
+        )}
 
-              <h3 className="text-xl font-heading font-bold mb-1 text-gray-900 root">
-                {skill.name}
-              </h3>
-              <p className="text-sm text-gray-500 mb-4">{skill.level}</p>
-
-              <div className="w-full h-1.5 bg-gray-100 rounded-full overflow-hidden">
-                <motion.div
-                  initial={{ width: 0 }}
-                  whileInView={{ width: `${skill.percent}%` }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1 }}
-                  className="h-full rounded-full bg-[#0148b9]"
-                />
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
+        {moreProjects.length > 0 && (
+          <div className="mt-12 flex justify-center">
+            <Link
+              href="/#project"
+              className="bg-[#0148b9] text-white font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-white hover:text-[#0148b9] transition-all duration-300 text-center"
+            >
+              Back to Home
+            </Link>
+          </div>
+        )}
       </div>
-    </section>
-    </motion.div>
+    </main>
   );
-};
-
-export default Skills;
+}
